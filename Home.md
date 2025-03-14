@@ -2,4 +2,4 @@
 Action successfully pushed the contents of the `wiki/` folder to the GitHub
 wiki. 🥳
 
-Check out [this stuff!](./somewhere-else)
+Check out [this stuff!](./somewhere-else$2)
